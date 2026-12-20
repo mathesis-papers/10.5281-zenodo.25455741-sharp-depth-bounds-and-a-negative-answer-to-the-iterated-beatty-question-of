@@ -1,0 +1,23 @@
+{
+  "id": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+  "revision": 2,
+  "problem_ids": [
+    "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+  ],
+  "topic": "The iterated Beatty range test below the golden threshold and for mixed moduli",
+  "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Question 1 of Khani, Valizadeh and Zarei (arXiv:2607.12817v1, p. 8, Eq. (1) on p. 1) negatively by a fixed point at modulus √2. Their test is exact at depth n whenever the first $n$ reciprocal powers of the modulus sum to at most one. When the sum exceeds one and the modulus is transcendental and greater than one, their earlier density theorem gives infinitely many missed targets. For Question 2 we give an exact test for mixed moduli by bounding the integer corrections to each proposed preimage.",
+  "summary": "The Lean declaration IteratedBeattyRangeRefutation.result refutes the universal equivalence at depth three. Written proofs give persistence at all greater depths, a finite criterion for mixed moduli, and sharp uniform depth cutoffs. An integer checker compares finite ranges and test predictions.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+}

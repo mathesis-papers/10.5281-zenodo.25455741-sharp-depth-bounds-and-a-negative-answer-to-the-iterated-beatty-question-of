@@ -1,0 +1,9 @@
+Ordered moduli sqrt(d) with d in (2, 3, 5, 6, 7)
+Depth 1, targets 1-512, 2560 comparisons, 0 original false negatives
+Depth 2, targets 1-512, 12800 comparisons, 3 original false negatives
+Depth 3, targets 1-512, 64000 comparisons, 271 original false negatives
+Depth 4, targets 1-512, 320000 comparisons, 1424 original false negatives
+Separate constant series, depths 1-8, targets 1-512
+Original false negatives by radicand {2: 286, 3: 0, 5: 0, 6: 0, 7: 0}
+Corrected test agrees with enumeration throughout.
+The original test has no false positives in these ranges.

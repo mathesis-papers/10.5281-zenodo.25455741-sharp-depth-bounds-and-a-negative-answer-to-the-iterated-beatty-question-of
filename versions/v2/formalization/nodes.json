@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:2:s1",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+      },
+      "lineage": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+      "scope": "in_scope",
+      "statement": "For $a=\\sqrt2$, the target $2$ belongs to every iterate range and fails\nthe test at every depth $n\\ge3$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+      "toolchain": null,
+      "version": 2,
+      "work": "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+      },
+      "lineage": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+      "scope": "in_scope",
+      "statement": "A positive integer $x$ lies in the range of $F$ if and only if there are\nintegers $1\\le h_i\\le\\lceil B_i\\rceil$ such that, with $y_0=x$ and\n$y_i=q_i+h_i$,\n\\begin{equation}\n             0<a_i y_i-y_{i-1}<1\\qquad(1\\le i\\le n). \n\\end{equation}\nThe choice $h_i=1$ throughout always suffices for membership if it passes\n\\eqref{chain}. It is necessary when all $B_i\\le1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+      "toolchain": null,
+      "version": 2,
+      "work": "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+      },
+      "lineage": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+      "scope": "in_scope",
+      "statement": "For either alternating word $(f_a\\circ f_b)^m$ or $(f_b\\circ f_a)^m$,\nwith positive irrational $a,b$ and positive integer $m$, \\eqref{chain}\ngives a test using only the fractional parts $\\{x/P_i\\}$ and the moduli.\nIf both moduli exceed $2$, all corrections equal one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+      "toolchain": null,
+      "version": 2,
+      "work": "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:2:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+      },
+      "lineage": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+      "scope": "in_scope",
+      "statement": "Let $a>1$ be irrational and $S_n(a)=\\sum_{j=1}^n a^{-j}$.\nIf $S_n(a)\\le1$, the conjunction \\eqref{first}--\\eqref{later} is exact\nat depth $n$. If $S_n(a)>1$ and $a$ is transcendental, infinitely many\npositive integers in the range fail the conjunction.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+      "toolchain": null,
+      "version": 2,
+      "work": "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+      },
+      "lineage": "collected:khani-valizadeh-zarei-2026-iterated-beatty-extension:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+      "scope": "in_scope",
+      "statement": "For $n\\ge2$ the unique solution $s_n\\in(1,2)$ of $S_n(s_n)=1$ is the\nleast lower cutoff giving exactness for every irrational $a\\ge s_n$ at\ndepth $n$. The cutoffs increase to $2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+      "toolchain": null,
+      "version": 2,
+      "work": "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+    }
+  ]
+}

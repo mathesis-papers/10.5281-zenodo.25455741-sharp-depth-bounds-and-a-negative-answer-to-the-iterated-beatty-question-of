@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 62353,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "9670f057131ee3cff152328908f60078e6c602229d960783f9c239f9dcc5df1d",
+      "sha256": "9670f057131ee3cff152328908f60078e6c602229d960783f9c239f9dcc5df1d"
+    },
+    "source": {
+      "bytes": 8047,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "9ea9394c818e0409d6ddc9928e572b09f048328226338f23c0290209171e49fe",
+      "sha256": "9ea9394c818e0409d6ddc9928e572b09f048328226338f23c0290209171e49fe"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Question 1 of Khani, Valizadeh and Zarei (arXiv:2607.12817v1, p. 8, Eq. (1) on p. 1) negatively by a fixed point at modulus √2. Their test is exact at depth n whenever the first $n$ reciprocal powers of the modulus sum to at most one. When the sum exceeds one and the modulus is transcendental and greater than one, their earlier density theorem gives infinitely many missed targets. For Question 2 we give an exact test for mixed moduli by bounding the integer corrections to each proposed preimage.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "d3e19fff631e9776ff41e554768b76ffc5314f68",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 62353,
+      "sha256": "9670f057131ee3cff152328908f60078e6c602229d960783f9c239f9dcc5df1d",
+      "url": "/api/v1/collected-papers/khani-valizadeh-zarei-2026-iterated-beatty-extension/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T15:53:14.794846280Z",
+    "record": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+    "repository_name": "10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of",
+    "source": {
+      "bytes": 8047,
+      "sha256": "9ea9394c818e0409d6ddc9928e572b09f048328226338f23c0290209171e49fe",
+      "url": "/api/v1/collected-papers/khani-valizadeh-zarei-2026-iterated-beatty-extension/files/source?version=2"
+    },
+    "title": "Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T15:53:14.794846280Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "khani-valizadeh-zarei-2026-iterated-beatty-extension"
+  }
+}

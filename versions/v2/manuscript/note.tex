@@ -1,0 +1,224 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Iterated Beatty sequences; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Question~1 of Khani, Valizadeh and Zarei (arXiv:2607.12817v1, p.~8, Eq.~(1) on p.~1) negatively by a fixed point at modulus $\sqrt2$. Their test is exact at depth $n$ whenever the first $n$ reciprocal powers of the modulus sum to at most one. When the sum exceeds one and the modulus is transcendental and greater than one, their earlier density theorem gives infinitely many missed targets. For Question~2 we give an exact test for mixed moduli by bounding the integer corrections to each proposed preimage.
+\end{abstract}
+
+\section{Where the range test fails}
+For $a>0$ put $f_a(k)=\lfloor ak\rfloor$ on the nonnegative integers.
+We take positive integers $x,n$ and seek a positive $k$ with $f_a^n(k)=x$.
+Write $\{t\}=t-\lfloor t\rfloor$. Khani, Valizadeh and Zarei
+\cite[p.~1, Theorem]{kvz} characterize this range for irrational
+$a>c=(3+\sqrt5)/2$ by the conjunction
+\begin{align}
+  1-1/a &< \{x/a\}<1, \label{first}\\
+  1-2/a &< \{x/a^i\}-\{x/a^{i-1}\}/a <1-1/a
+                     \qquad(2\le i\le n). \label{later}
+\end{align}
+Their Question~1 asks whether the equivalence extends to all irrational
+$1<a<c$. A single term of \eqref{later} rules this out.
+
+\begin{proposition}
+For $a=\sqrt2$, the target $2$ belongs to every iterate range and fails
+the test at every depth $n\ge3$.
+\end{proposition}
+\begin{proof}
+Since $2<2\sqrt2<3$, the point $2$ is fixed. Now $2/a^2=1$ and
+$2/a^3=1/a$. The middle expression in \eqref{later} at $i=3$ is
+$1/a>1-1/a$.
+\end{proof}
+
+The missed target comes from an underestimate of a preimage. At step three
+the test uses $\lfloor 2/a^3\rfloor+1=1$ where the true preimage is $2$.
+We next bound the size of this discrepancy. The bound yields a finite test
+even when the moduli vary, as in Question~2 of \cite[p.~8]{kvz}.
+
+\section{Integer corrections for mixed moduli}
+Let $a_1,\ldots,a_n$ be positive irrationals and
+$F=f_{a_1}\circ\cdots\circ f_{a_n}$, with $f_{a_n}$ applied first.
+Set $P_0=1$, $B_0=0$, and for $1\le i\le n$ put
+\[
+ P_i=a_1\cdots a_i,\qquad q_i=\lfloor x/P_i\rfloor,\qquad
+ B_i=(1+B_{i-1})/a_i .
+\]
+The quantity $B_i$ bounds the total rounding error after division by $P_i$.
+
+\begin{theorem}\label{range}
+A positive integer $x$ lies in the range of $F$ if and only if there are
+integers $1\le h_i\le\lceil B_i\rceil$ such that, with $y_0=x$ and
+$y_i=q_i+h_i$,
+\begin{equation}
+             0<a_i y_i-y_{i-1}<1\qquad(1\le i\le n). \label{chain}
+\end{equation}
+The choice $h_i=1$ throughout always suffices for membership if it passes
+\eqref{chain}. It is necessary when all $B_i\le1$.
+\end{theorem}
+\begin{proof}
+Every passing chain gives $f_{a_i}(y_i)=y_{i-1}$ and hence $F(y_n)=x$.
+Conversely, start from a preimage $y_n$ and apply the maps in order.
+All intermediate integers are positive since zero maps to zero.
+Irrationality gives $0<e_i=a_i y_i-y_{i-1}<1$. With $d_i=y_i-x/P_i$
+we have $d_0=0$ and
+\[
+  d_i=\frac{d_{i-1}+e_i}{a_i}
+      =\sum_{j=1}^i\frac{e_j}{a_j\cdots a_i}
+      <\sum_{j=1}^i\frac{1}{a_j\cdots a_i}=B_i .
+\]
+Thus $h_i=d_i+\{x/P_i\}$ is a positive integer strictly below $B_i+1$.
+This proves the bound, including integral $B_i$.
+\end{proof}
+
+For $h_i=1$, the first inequality is \eqref{first} with $a=a_1$.
+For $i\ge2$, cancellation gives
+\[
+  \{x/P_i\}-\{x/P_{i-1}\}/a_i=q_{i-1}/a_i-q_i .
+\]
+Consequently \eqref{chain} says precisely that this difference lies
+between $1-2/a_i$ and $1-1/a_i$, strictly. In particular the original
+conjunction can never give a false positive.
+
+This distinction matters for the numerical comparison in
+\cite[Eq.~(2), \S\S2--3]{ash}. Set $\rho_0=0$ and
+$\rho_i=(1-\{x/a^i\})/a$ for $i\ge1$. With $h_i=1$ we have
+$a^2(\rho_i-\rho_{i-1}/a)=ay_i-y_{i-1}$.
+Testing the second difference alone drops the first condition.
+For example, at $a=\sqrt6$ both $x=3$ and $x=4$ give
+$y_1=2$, $y_2=1$, so both pass the second step. Only $4$ equals
+$\lfloor2\sqrt6\rfloor$. Thus $3$ fails the first step and cannot
+be a false positive for the full test.
+
+\begin{corollary}\label{mixed}
+For either alternating word $(f_a\circ f_b)^m$ or $(f_b\circ f_a)^m$,
+with positive irrational $a,b$ and positive integer $m$, \eqref{chain}
+gives a test using only the fractional parts $\{x/P_i\}$ and the moduli.
+If both moduli exceed $2$, all corrections equal one.
+\end{corollary}
+\begin{proof}
+Use $n=2m$ and alternate the moduli in the indicated order.
+Writing $r_i=\{x/P_i\}$, $r_0=h_0=0$, the middle expression in
+\eqref{chain} is $a_i(h_i-r_i)-(h_{i-1}-r_{i-1})$. The bounds on
+$h_i$ are independent of $x$. When $a_i>2$ throughout, induction gives
+$B_i<1$.
+\end{proof}
+
+For comparison, Carlitz, Scoville and Hoggatt \cite[Theorem~13 and
+(6.12)--(6.13)]{csh} give forward formulas for the golden ratio and its
+square. Vladimirov's image formula for quantized linear maps
+\cite[Lemma~10, (4.4)]{vlad} also applies successively with scalar
+multiplication and the floor map. The explicit bounds here specify which
+integer translates to test and when a single choice suffices.
+
+\section{Sharpness at fixed depth}
+\begin{theorem}\label{sharp}
+Let $a>1$ be irrational and $S_n(a)=\sum_{j=1}^n a^{-j}$.
+If $S_n(a)\le1$, the conjunction \eqref{first}--\eqref{later} is exact
+at depth $n$. If $S_n(a)>1$ and $a$ is transcendental, infinitely many
+positive integers in the range fail the conjunction.
+\end{theorem}
+\begin{proof}
+For equal moduli $B_i=S_i(a)\le S_n(a)$, so the first assertion follows
+from Theorem~\ref{range}. Multiplying the bound on $d_n$ by $a^n$
+gives the geometric error bound for iterated floors
+$a^nk-f_a^n(k)<1+a+\cdots+a^{n-1}$ for any positive input $k$
+(compare Fraenkel \cite{fr}).
+
+Suppose $S_n(a)>1$ and choose $1/S_n(a)<t<1$. By the extended
+Kronecker lemma of Khani, Valizadeh and Zarei
+\cite[p.~8, Theorem~3.4]{density}, for transcendental $a$ the vectors
+\[
+  \bigl(\{ak\},\{a f_a(k)\},\ldots,\{a f_a^{n-1}(k)\}\bigr)
+  \qquad(k=1,2,\ldots)
+\]
+are dense in $(0,1)^n$. Infinitely many lie in $(t,1)^n$, since removing
+finitely many points from that box leaves a nonempty open set.
+For such $k$ set $x=f_a^n(k)$. The coordinates are the errors
+$e_n,\ldots,e_1$ in the proof of Theorem~\ref{range}. Hence
+\[
+            k-x/a^n=d_n>t S_n(a)>1 .
+\]
+Thus $k>\lfloor x/a^n\rfloor+1$. Since $a>1$, increasing an input by
+one increases its floor image by at least one. The preimage is unique,
+so the proposed chain fails. The same strict increase makes the targets
+distinct.
+\end{proof}
+
+\begin{corollary}
+For $n\ge2$ the unique solution $s_n\in(1,2)$ of $S_n(s_n)=1$ is the
+least lower cutoff giving exactness for every irrational $a\ge s_n$ at
+depth $n$. The cutoffs increase to $2$.
+\end{corollary}
+\begin{proof}
+$S_n$ decreases continuously from $n$ at $1$ to $1-2^{-n}$ at $2$.
+Every smaller cutoff admits a transcendental $a$ between it and $s_n$
+with $a>1$, so Theorem~\ref{sharp} applies. Adding a term increases
+the root. For each $1<a<2$, $S_n(a)\to1/(a-1)>1$, forcing the roots
+eventually above $a$.
+\end{proof}
+
+This covers every irrational $a>2$, including the upper interval and
+the intervening quartic root in Question~1. Indeed $u^4-2u^3-u+1$
+is negative at $2$ and positive for large $u$, and neither possible
+rational root $\pm1$ vanishes. The cutoff does not classify individual
+algebraic moduli below it.
+
+\paragraph{Verification.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/d3e19fff631e9776ff41e554768b76ffc5314f68/D5/S3/Arith/Beatty/IteratedBeattyRangeRefutation.lean}{pinned Lean file}
+contains \nolinkurl{IteratedBeattyRangeRefutation.result}.
+This declaration proves the
+negation of the universal equivalence for positive inputs and irrational
+$1<a<c$ using $n=3$ and $x=2$ at $a=\sqrt2$. Persistence at all
+$n\ge3$ and the remaining results have written proofs. The accompanying
+integer computations compare both tests with finite range enumeration.
+
+\begin{thebibliography}{9}
+\bibitem{ash} J. M. Ashfaque,
+\href{https://www.researchgate.net/publication/409977651_An_Empirical_Analysis_of_Iterated_Beatty_Sequences_Below_the_Golden_Threshold_Interval_Collapse_and_Non-Uniform_Bifurcation}{An empirical analysis of iterated Beatty sequences below the golden threshold:
+interval collapse and non-uniform bifurcation}, 15 July 2026.
+\bibitem{csh} L. Carlitz, R. Scoville and V. E. Hoggatt, Jr.,
+\href{https://www.fq.math.ca/Scanned/10-1/carlitz1.pdf}{Fibonacci representations},
+\emph{Fibonacci Quart.} 10 (1972), 1--28.
+\bibitem{fr} A. S. Fraenkel,
+\href{https://doi.org/10.1090/S0002-9947-1994-1138949-9}{Iterated floor
+function, algebraic numbers, discrete chaos, Beatty subsequences, semigroups},
+\emph{Trans. Amer. Math. Soc.} 341 (1994), 639--664.
+\bibitem{density} M. Khani, A. N. Valizadeh and A. Zarei,
+Model-completeness and decidability of the additive structure of integers
+expanded with a function for a Beatty sequence,
+\href{https://arxiv.org/abs/2110.01673v6}{arXiv:2110.01673v6} (2024).
+\bibitem{kvz} M. Khani, A. N. Valizadeh and A. Zarei,
+A note on iterated Beatty sequences,
+\href{https://arxiv.org/abs/2607.12817v1}{arXiv:2607.12817v1} (2026).
+\bibitem{vlad} I. G. Vladimirov, Quantized linear systems on integer lattices:
+a frequency-based approach,
+\href{https://arxiv.org/abs/1501.04237v1}{arXiv:1501.04237v1} (2015).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
