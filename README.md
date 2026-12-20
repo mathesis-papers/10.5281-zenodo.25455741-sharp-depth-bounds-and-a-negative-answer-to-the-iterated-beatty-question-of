@@ -5,13 +5,15 @@
 We answer Question 1 of Khani, Valizadeh and Zarei (arXiv:2607.12817v1, p. 8, Eq. (1) on p. 1) negatively by a fixed point at modulus √2. Their test is exact at depth n whenever the first $n$ reciprocal powers of the modulus sum to at most one. When the sum exceeds one and the modulus is transcendental and greater than one, their earlier density theorem gives infinitely many missed targets. For Question 2 we give an exact test for mixed moduli by bounding the integer corrections to each proposed preimage.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25455742](https://doi.org/10.5281/zenodo.25455742)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25455741](https://doi.org/10.5281/zenodo.25455741)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [khani-valizadeh-zarei-2026-iterated-beatty-extension](https://mathesis-omega-research.apps.chrono-ai.fun/papers/khani-valizadeh-zarei-2026-iterated-beatty-extension?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/khani-valizadeh-zarei-2026-iterated-beatty-extension?version=2
+Haobo Ma, Wenlin Zhang (2026). Sharp depth bounds and a negative answer to the iterated Beatty question of Khani, Valizadeh and Zarei. Mathesis, version 2. https://doi.org/10.5281/zenodo.25455742
 
 ## Statement progress
 
